@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kallpa Training | Centro de entrenamiento en Huánuco</title>
+<meta name="description" content="Entrenamiento de fuerza, funcional y cardio con método en Huánuco. Cotiza tu plan en línea.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+<style>
+:root{--ink:#0c1020;--chalk:#f4f5f8;--cobalt:#2b4bff;--cobalt-d:#1f38c9;--sun:#ffd23f;--mute:#5b6275;--line:#dcdfe8;--r:14px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--chalk);line-height:1.6;font-size:17px}
+h1,h2,h3,h4{font-family:'Barlow Condensed',sans-serif;line-height:1.02;letter-spacing:.01em}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:96px 0;scroll-margin-top:84px}
+h2{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:800;text-transform:uppercase}
+.lead{color:var(--mute);max-width:56ch;margin-top:14px}
+i[data-lucide],svg.lucide{width:1.2em;height:1.2em;vertical-align:-.2em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font:700 1.05rem 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--cobalt);color:#fff}.btn-p:hover{background:var(--cobalt-d)}
+.btn-s{background:var(--sun);color:var(--ink)}
+.btn-o{border-color:#fff;color:#fff}.btn-o:hover{background:#fff;color:var(--ink)}
+.btn-d{border-color:var(--ink);color:var(--ink);background:transparent}.btn-d:hover{background:var(--ink);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(12,16,32,.92);backdrop-filter:blur(10px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:800 1.6rem 'Barlow Condensed';text-decoration:none;letter-spacing:.04em}
+.logo span{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--cobalt)}
+.menu{display:flex;gap:26px;list-style:none;padding:0}
+.menu a{text-decoration:none;font-weight:500;font-size:.98rem;opacity:.85;padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+.menu a:hover,.menu a.on{opacity:1;border-color:var(--sun)}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:8px}
+@media(max-width:960px){.burger{display:block}.menu{position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:8px 22px 18px;display:none;border-top:1px solid #ffffff22}.menu.open{display:flex}.menu a{display:block;padding:14px 0;border-bottom:1px solid #ffffff14}}
+/* hero */
+#inicio{padding:0;min-height:calc(100vh - 68px);display:flex;align-items:center;color:#fff;position:relative;background:var(--ink) center/cover}
+#inicio .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#inicio:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(12,16,32,.94) 15%,rgba(12,16,32,.55) 60%,rgba(12,16,32,.25));z-index:1}
+#inicio .wrap{position:relative;z-index:2;padding-top:70px;padding-bottom:70px}
+#inicio h1{font-size:clamp(3.4rem,10vw,7.6rem);font-weight:800;text-transform:uppercase;max-width:11ch}
+#inicio h1 em{font-style:normal;color:var(--sun)}
+#inicio p.lead{color:#dfe3f2;font-size:1.2rem;max-width:50ch;margin:22px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.strip{display:flex;flex-wrap:wrap;gap:34px;margin-top:56px;padding-top:26px;border-top:1px solid #ffffff33}
+.strip div{font-size:.95rem;color:#cfd5ea}.strip b{display:block;font:800 2.2rem 'Barlow Condensed';color:#fff}
+/* nosotros */
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.about .ph{position:relative}
+.about .ph img{border-radius:var(--r);aspect-ratio:4/5;object-fit:cover;width:100%}
+.about .badge{position:absolute;right:-14px;bottom:28px;background:var(--sun);padding:16px 20px;border-radius:var(--r);font:800 1.5rem 'Barlow Condensed';line-height:1.1;box-shadow:0 14px 30px #0003}
+.pts{display:grid;gap:18px;margin:28px 0}
+.pts div{display:flex;gap:14px}.pts i{color:var(--cobalt);flex:none;margin-top:4px}
+.pts b{display:block;font-weight:600}.pts span{color:var(--mute);font-size:.97rem}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.metrics div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.metrics b{font:800 2.6rem 'Barlow Condensed';color:var(--cobalt);display:block;line-height:1}
+.metrics span{font-size:.88rem;color:var(--mute)}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .badge{right:10px}}
+/* servicios */
+#servicios{background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+.chip{padding:10px 20px;border-radius:999px;border:2px solid var(--line);background:#fff;font:700 1rem 'Barlow Condensed';letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--cobalt)}.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.card{background:var(--chalk);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:10px}
+.card .ic{width:52px;height:52px;border-radius:12px;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-size:1.4rem}
+.card h3{font-size:1.9rem;font-weight:700;text-transform:uppercase}
+.card p{color:var(--mute);font-size:.98rem;flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:.9rem;color:var(--mute);border-top:1px dashed var(--line);padding-top:12px}
+.card .meta b{color:var(--ink);font:700 1.5rem 'Barlow Condensed'}
+.card .btn{justify-content:center;padding:11px 20px}
+/* 3D tilt */
+.tilt{position:relative;transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .3s;will-change:transform}
+.tilt.moving{transition:transform .08s linear}
+.tilt:hover{box-shadow:0 22px 44px #0c102026}
+.tilt .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.38),transparent 55%);z-index:3}
+.tilt:hover .glare{opacity:1}
+.tilt .z{transform:translateZ(22px)}
+@media(prefers-reduced-motion:reduce){.tilt{transform:none!important}html{scroll-behavior:auto}}
+/* calculadora */
+#cotizar{scroll-margin-top:90px}
+.calc{margin-top:40px;display:grid;grid-template-columns:1.25fr .75fr;gap:28px;background:var(--ink);color:#fff;border-radius:22px;padding:34px}
+.calc h3{font-size:1.7rem;text-transform:uppercase;margin-bottom:12px;font-weight:700}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
+.plan{border:2px solid #ffffff33;border-radius:12px;padding:16px;cursor:pointer;transition:.2s;display:block}
+.plan:hover{border-color:#ffffff88}
+.plan input{position:absolute;opacity:0}
+.plan:has(input:checked){border-color:var(--sun);background:#ffffff10}
+.plan:has(input:focus-visible){outline:3px solid var(--sun)}
+.plan b{font:800 1.5rem 'Barlow Condensed';display:block;text-transform:uppercase}
+.plan em{font-style:normal;color:var(--sun);font:700 1.3rem 'Barlow Condensed'}
+.plan small{display:block;color:#b8bfd8;font-size:.84rem;line-height:1.4;margin-top:4px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.row label{cursor:pointer}
+.row input{position:absolute;opacity:0}
+.row span{display:block;padding:10px 18px;border:2px solid #ffffff33;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s}
+.row input:checked+span{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.row input:focus-visible+span{outline:3px solid var(--sun)}
+.sum{background:#fff;color:var(--ink);border-radius:16px;padding:24px;align-self:start}
+.sum h3{margin-bottom:8px}
+.sum dl{display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:.97rem}
+.sum dt{color:var(--mute)}.sum dd{text-align:right;font-weight:600}
+.sum .off{color:#0f8a4b}
+.sum .tot{border-top:2px solid var(--ink);margin-top:14px;padding-top:12px;display:flex;justify-content:space-between;align-items:baseline}
+.sum .tot b{font:800 2.8rem 'Barlow Condensed';color:var(--cobalt);line-height:1}
+.sum .acts{display:grid;gap:10px;margin-top:18px}
+.sum .btn{justify-content:center;font-size:1rem}
+.note{font-size:.84rem;color:var(--mute);margin-top:12px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:13px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:90;font-weight:600}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.calc{grid-template-columns:1fr;padding:22px}.plans{grid-template-columns:1fr}}
+/* proyectos */
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;display:block;width:100%}
+.pcard .im{aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#2b4bff,#0c1020)}
+.pcard img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pcard:hover img{transform:scale(1.07)}
+.pcard .tx{padding:22px}
+.pcard h3{font-size:1.7rem;font-weight:700;text-transform:uppercase;margin:10px 0 6px}
+.pcard p{color:var(--mute);font-size:.96rem}
+.tags{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tag{font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;background:#e6eaff;color:var(--cobalt-d)}
+.st{font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;margin-left:auto}
+.st.ok{background:#d9f5e5;color:#0b6b3a}.st.go{background:#fff0bf;color:#7a5a00}
+/* modal + lightbox */
+.ov{position:fixed;inset:0;background:rgba(8,10,22,.88);z-index:80;display:none;align-items:center;justify-content:center;padding:20px}
+.ov.open{display:flex}
+.mod{background:#fff;border-radius:18px;max-width:760px;width:100%;max-height:90vh;overflow:auto;position:relative}
+.mod img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.mod .bd{padding:28px}
+.mod h3{font-size:2.3rem;text-transform:uppercase;margin:12px 0}
+.mod ul{padding-left:20px;color:var(--mute);margin:12px 0 20px}
+.xbtn{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;display:grid;place-items:center;z-index:2;box-shadow:0 4px 14px #0004}
+.lb{flex-direction:column;gap:14px}
+.lb img{max-height:78vh;max-width:94vw;border-radius:10px;object-fit:contain}
+.lb p{color:#fff;font-weight:500}
+.lb .nav-b{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;border:0;background:#ffffffe6;cursor:pointer;display:grid;place-items:center}
+.lb .l{left:16px}.lb .r{right:16px}
+.lb .xbtn{position:fixed}
+/* galeria */
+#galeria{background:#fff}
+.gal{columns:4 220px;column-gap:14px;margin-top:36px}
+.gal button{display:block;width:100%;margin:0 0 14px;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;position:relative;background:linear-gradient(135deg,#2b4bff,#0c1020);break-inside:avoid}
+.gal img{width:100%;transition:transform .6s,filter .3s}
+.gal button:hover img{transform:scale(1.08);filter:brightness(.8)}
+.gal button span{position:absolute;left:12px;bottom:10px;color:#fff;font-weight:600;font-size:.9rem;opacity:0;transition:.3s;text-shadow:0 1px 6px #000}
+.gal button:hover span{opacity:1}
+/* contacto */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;margin-top:36px}
+.info{background:var(--ink);color:#fff;border-radius:20px;padding:34px}
+.info ul{list-style:none;padding:0;display:grid;gap:20px;margin-top:20px}
+.info li{display:flex;gap:14px}.info li i{color:var(--sun);flex:none;margin-top:3px}
+.info small{display:block;color:#aab2cf}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f{display:flex;flex-direction:column;gap:6px}.f.w{grid-column:1/-1}
+label.l{font-weight:600;font-size:.92rem}
+input.i,select.i,textarea.i{font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:var(--chalk);width:100%}
+input.i:focus,select.i:focus,textarea.i:focus{outline:none;border-color:var(--cobalt)}
+.f.bad .i{border-color:#d92d3a}
+.err{color:#d92d3a;font-size:.85rem;min-height:1em;display:none}.f.bad .err{display:block}
+.ok-box{display:none;grid-column:1/-1;background:#d9f5e5;color:#0b6b3a;border-radius:12px;padding:18px;gap:12px;align-items:flex-start}
+.ok-box.show{display:flex}
+@media(max-width:860px){.contact{grid-template-columns:1fr}form{grid-template-columns:1fr}}
+footer{background:var(--ink);color:#b8bfd8;padding:60px 0 26px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+.fg h4{color:#fff;font-size:1.3rem;text-transform:uppercase;margin-bottom:12px}
+.fg a{display:block;text-decoration:none;padding:3px 0;font-size:.95rem}.fg a:hover{color:var(--sun)}
+.soc{display:flex;gap:10px;margin-top:14px}
+.soc a{width:40px;height:40px;border:1px solid #ffffff33;border-radius:50%;display:grid;place-items:center;padding:0}
+.copy{border-top:1px solid #ffffff22;margin-top:36px;padding-top:20px;font-size:.88rem}
+@media(max-width:860px){.fg{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#inicio"><span><i data-lucide="dumbbell"></i></span>KALLPA</a>
+  <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><i data-lucide="menu"></i></button>
+  <ul class="menu" id="menu">
+   <li><a href="#inicio">Inicio</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#servicios">Servicios</a></li>
+   <li><a href="#proyectos">Proyectos</a></li><li><a href="#galeria">Galería de fotos</a></li><li><a href="#contacto">Contáctanos</a></li>
+  </ul>
+ </div>
+</header>
+
+<main>
+<section id="inicio">
+ <img class="bg" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=85" alt="" onerror="this.remove()">
+ <div class="wrap">
+  <h1>Entrena con <em>método,</em> no con suerte</h1>
+  <p class="lead">Fuerza, funcional y cardio con entrenadores certificados y un plan medido cada semana. Empieza con una evaluación corporal y cotiza tu membresía en un minuto.</p>
+  <div class="ctas">
+   <a class="btn btn-s" href="#cotizar"><i data-lucide="calculator"></i>Cotizar mi plan</a>
+   <a class="btn btn-o" href="#servicios"><i data-lucide="layout-grid"></i>Ver disciplinas</a>
+  </div>
+  <div class="strip"><div><b>6:00 a 22:00</b>Lunes a sábado</div><div><b>12 coaches</b>Certificados</div><div><b>1 clase gratis</b>Para conocernos</div></div>
+ </div>
+</section>
+
+<section id="nosotros">
+ <div class="wrap about">
+  <div class="ph tilt" data-tilt="6">
+   <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85" alt="Entrenadora guiando una sesión de fuerza" onerror="this.style.minHeight='340px';this.style.background='#2b4bff'">
+   <div class="badge z">Kallpa<br>significa fuerza</div><div class="glare"></div>
+  </div>
+  <div>
+   <h2>Nacimos en un garaje de Huánuco</h2>
+   <p class="lead">En 2012 dos entrenadores abrieron un garaje con cuatro barras y una idea: que entrenar bien no dependa de tener experiencia previa. Hoy somos un centro de 900 m2 con la misma regla.</p>
+   <div class="pts">
+    <div><i data-lucide="clipboard-check"></i><p><b>Evaluación antes de entrenar</b><span>Medimos fuerza, movilidad y composición corporal el primer día.</span></p></div>
+    <div><i data-lucide="line-chart"></i><p><b>Progreso con números</b><span>Cada mes comparas tus marcas con las de tu primera semana.</span></p></div>
+    <div><i data-lucide="users"></i><p><b>Grupos de máximo 12 personas</b><span>Tu coach corrige tu técnica, no solo cuenta repeticiones.</span></p></div>
+   </div>
+   <div class="metrics">
+    <div><b data-n="14">0</b><span>años entrenando</span></div>
+    <div><b data-n="2300">0</b><span>socios formados</span></div>
+    <div><b data-n="96">0</b><span>% que renueva</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="servicios">
+ <div class="wrap">
+  <h2>Disciplinas y planes</h2>
+  <p class="lead">Filtra por objetivo y pulsa Cotizar: la calculadora se abre con la disciplina elegida.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar disciplinas"></div>
+  <div class="grid3" id="svc"></div>
+
+  <div id="cotizar" class="calc">
+   <div>
+    <h3>1. Elige tu plan</h3>
+    <div class="plans" id="plans"></div>
+    <h3>2. Duración</h3>
+    <div class="row" id="dur"></div>
+    <h3>3. Extras</h3>
+    <div class="row" id="ext"></div>
+    <h3>4. Disciplina principal</h3>
+    <div class="row" id="disc"></div>
+   </div>
+   <div class="sum" aria-live="polite">
+    <h3>Tu cotización</h3>
+    <dl id="brk"></dl>
+    <div class="tot"><span>Total</span><b id="tot">S/ 0</b></div>
+    <div class="acts">
+     <a class="btn btn-p" id="wa" href="#" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Enviar por WhatsApp</a>
+     <button class="btn btn-d" id="cp" type="button"><i data-lucide="copy"></i>Copiar cotización</button>
+    </div>
+    <p class="note">Precios en soles, incluyen IGV. Se paga al iniciar el plan.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="proyectos">
+ <div class="wrap">
+  <h2>Proyectos con resultados</h2>
+  <p class="lead">Programas que armamos con empresas, colegios y grupos de la región. Abre cada uno para ver el detalle.</p>
+  <div class="grid3" id="prj" style="margin-top:36px"></div>
+ </div>
+</section>
+
+<section id="galeria">
+ <div class="wrap">
+  <h2>Galería de fotos</h2>
+  <p class="lead">Un recorrido por la sala, las clases y las competencias del club.</p>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section id="contacto">
+ <div class="wrap">
+  <h2>Contáctanos</h2>
+  <p class="lead">Reserva tu clase gratis o pregunta lo que necesites. Respondemos el mismo día.</p>
+  <div class="contact">
+   <div class="info">
+    <h3 style="font-size:2rem;text-transform:uppercase">Ven a conocer la sala</h3>
+    <ul>
+     <li><i data-lucide="map-pin"></i><p>Jr. Dos de Mayo 845, Huánuco<small>A dos cuadras de la Plaza de Armas</small></p></li>
+     <li><i data-lucide="phone"></i><p>+51 962 000 000<small>Llamadas y WhatsApp</small></p></li>
+     <li><i data-lucide="mail"></i><p>hola@kallpatraining.pe<small>Escríbenos cuando quieras</small></p></li>
+     <li><i data-lucide="clock"></i><p>Lunes a sábado 6:00 a 22:00<small>Domingos 8:00 a 13:00</small></p></li>
+    </ul>
+   </div>
+   <form id="frm" novalidate>
+    <div class="f"><label class="l" for="nm">Nombre completo</label><input class="i" id="nm" autocomplete="name"><span class="err"></span></div>
+    <div class="f"><label class="l" for="tl">Celular</label><input class="i" id="tl" inputmode="numeric" placeholder="9 dígitos" autocomplete="tel"><span class="err"></span></div>
+    <div class="f"><label class="l" for="em">Correo</label><input class="i" id="em" type="email" autocomplete="email"><span class="err"></span></div>
+    <div class="f"><label class="l" for="ob">Objetivo</label><select class="i" id="ob"><option value="">Selecciona</option><option>Ganar fuerza</option><option>Bajar de peso</option><option>Mejorar resistencia</option><option>Rehabilitación y movilidad</option></select><span class="err"></span></div>
+    <div class="f w"><label class="l" for="ms">Mensaje</label><textarea class="i" id="ms" rows="4" placeholder="Cuéntanos tu experiencia y tus horarios"></textarea><span class="err"></span></div>
+    <div class="f w"><button class="btn btn-p" type="submit" style="justify-content:center"><i data-lucide="send"></i>Reservar clase gratis</button></div>
+    <div class="ok-box" id="okb" role="status"><i data-lucide="check-circle-2"></i><p><b>Solicitud recibida.</b><br><span id="okt"></span></p></div>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fg">
+   <div><a class="logo" href="#inicio" style="color:#fff"><span><i data-lucide="dumbbell"></i></span>KALLPA</a><p style="margin-top:12px;font-size:.95rem">Centro de entrenamiento de fuerza y acondicionamiento en Huánuco.</p>
+    <div class="soc"><a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a><a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a><a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a></div></div>
+   <div><h4>Navegación</h4><a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a></div>
+   <div><h4>Más</h4><a href="#galeria">Galería de fotos</a><a href="#contacto">Contáctanos</a><a href="#cotizar">Cotizar plan</a></div>
+   <div><h4>Horarios</h4><a href="#contacto">Lun a sáb 6:00 a 22:00</a><a href="#contacto">Dom 8:00 a 13:00</a></div>
+  </div>
+  <p class="copy">&copy; 2026 Kallpa Training. Todos los derechos reservados.</p>
+ </div>
+</footer>
+
+<div class="ov" id="mo" role="dialog" aria-modal="true" aria-label="Detalle del proyecto"><div class="mod" id="mb"></div></div>
+<div class="ov lb" id="lb" role="dialog" aria-modal="true" aria-label="Visor de fotos">
+ <button class="xbtn" data-close aria-label="Cerrar"><i data-lucide="x"></i></button>
+ <button class="nav-b l" id="lp" aria-label="Anterior"><i data-lucide="chevron-left"></i></button>
+ <img id="li" alt=""><p id="lc"></p>
+ <button class="nav-b r" id="ln" aria-label="Siguiente"><i data-lucide="chevron-right"></i></button>
+</div>
+<div class="toast" id="ts" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var U=function(id,w){return'https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w='+w+'&q=85'};
+var fb="this.style.display='none'";
+function icons(){if(window.lucide&&lucide.createIcons)lucide.createIcons()}
+function toast(t){var e=$('#ts');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('show')},2600)}
+
+/* datos */
+var DISC=[
+ {id:'fuerza',g:'Fuerza',n:'Fuerza y musculación',ic:'dumbbell',d:'Sala de pesas con barras, discos y rack. Rutinas por nivel con control de cargas.',p:'Base'},
+ {id:'funcional',g:'Funcional',n:'Entrenamiento funcional',ic:'activity',d:'Circuitos grupales de cuerpo completo con kettlebells, cuerdas y cajones.',p:'Pro'},
+ {id:'cardio',g:'Cardio',n:'Cardio y resistencia',ic:'heart-pulse',d:'Bicicletas, remos y running guiado por zonas de frecuencia cardíaca.',p:'Base'},
+ {id:'hiit',g:'Funcional',n:'HIIT de 30 minutos',ic:'timer',d:'Intervalos cortos de alta intensidad para quemar grasa con poco tiempo.',p:'Pro'},
+ {id:'personal',g:'Fuerza',n:'Entrenador personal',ic:'user-check',d:'Dos sesiones por semana uno a uno, con plan y seguimiento semanal.',p:'Elite'},
+ {id:'movilidad',g:'Movilidad',n:'Movilidad y rehabilitación',ic:'person-standing',d:'Trabajo articular y estiramientos guiados para volver a entrenar sin dolor.',p:'Pro'}
+];
+var PLANS=[
+ {id:'Base',pr:89,t:'Sala de pesas y cardio, 6 días por semana.'},
+ {id:'Pro',pr:139,t:'Sala más clases grupales ilimitadas.'},
+ {id:'Elite',pr:219,t:'Todo lo anterior más 2 sesiones personales por semana.'}
+];
+var DUR=[{m:1,off:0,l:'1 mes'},{m:3,off:.08,l:'3 meses, 8% off'},{m:6,off:.15,l:'6 meses, 15% off'},{m:12,off:.22,l:'12 meses, 22% off'}];
+var EXT=[{id:'eval',l:'Evaluación corporal',pr:40,once:1},{id:'nutri',l:'Plan nutricional',pr:60},{id:'lock',l:'Casillero personal',pr:15}];
+var PRJ=[
+ {t:'Reto 90 días',c:'Comunidad',s:'Finalizado',ok:1,im:'1571019613454-1cb2f99b2d8b',d:'Programa grupal de 90 días con 140 participantes y mediciones mensuales.',l:['Pérdida promedio de 6,2 kg de grasa','82% terminó el reto completo','Charlas de nutrición cada 2 semanas']},
+ {t:'Pausas activas corporativas',c:'Empresas',s:'En curso',ok:0,im:'1581009146145-b5ef050c2e1e',d:'Sesiones de 15 minutos en oficinas para reducir dolor lumbar y estrés.',l:['6 empresas de Huánuco inscritas','Coach en sitio 3 veces por semana','Informe mensual de asistencia']},
+ {t:'Escuela de atletismo juvenil',c:'Jóvenes',s:'En curso',ok:0,im:'1526506118085-60ce8714f8c5',d:'Formación en carrera, saltos y fuerza básica para escolares de 12 a 17 años.',l:['60 estudiantes de 4 colegios','Competencia interna cada trimestre','Entrenadores con certificación juvenil']},
+ {t:'Copa Kallpa de fuerza',c:'Competencia',s:'Finalizado',ok:1,im:'1599058917212-d750089bc07e',d:'Torneo anual de levantamiento con categorías por peso y nivel principiante.',l:['120 atletas inscritos','Jueces con licencia nacional','Premios para los tres primeros puestos']}
+];
+var GAL=[['1534438327276-14e5300c3a48','Sala de pesas'],['1517836357463-d25dfeac3438','Clase de fuerza'],['1540497077202-7c8a3999166f','Circuito funcional'],['1571019613454-1cb2f99b2d8b','Entrenamiento personal'],['1574680096145-d05b474e2155','Rutina de barra'],['1549060279-7e168fcee0c2','Zona de peso libre'],['1526506118085-60ce8714f8c5','Carrera guiada'],['1599058917212-d750089bc07e','Kettlebells']];
+
+/* menu */
+var menu=$('#menu'),bg=$('#burger');
+bg.addEventListener('click',function(){var o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+$$('a[href^="#"]',menu).forEach(function(a){a.addEventListener('click',function(){menu.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+var secs=$$('main section'),links=$$('a',menu);
+function spy(){var y=window.scrollY+120,cur='';secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id});links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})}
+window.addEventListener('scroll',spy,{passive:true});spy();
+
+/* servicios */
+var filt='Todos',gs=['Todos'].concat(DISC.map(function(d){return d.g}).filter(function(v,i,a){return a.indexOf(v)===i}));
+function renderChips(){$('#chips').innerHTML=gs.map(function(g){return'<button class="chip" aria-pressed="'+(g===filt)+'" data-g="'+g+'">'+g+'</button>'}).join('')}
+function renderSvc(){
+ var pr={};PLANS.forEach(function(p){pr[p.id]=p.pr});
+ $('#svc').innerHTML=DISC.filter(function(d){return filt==='Todos'||d.g===filt}).map(function(d){
+  return'<article class="card tilt" data-tilt="8"><div class="ic z"><i data-lucide="'+d.ic+'"></i></div><h3 class="z">'+d.n+'</h3><p>'+d.d+'</p><div class="meta"><span>Desde, plan '+d.p+'</span><b>S/ '+pr[d.p]+'/mes</b></div><button class="btn btn-p" data-q="'+d.id+'"><i data-lucide="calculator"></i>Cotizar</button><div class="glare"></div></article>'}).join('');
+ icons();
+}
+renderChips();renderSvc();
+$('#chips').addEventListener('click',function(e){var b=e.target.closest('.chip');if(!b)return;filt=b.dataset.g;renderChips();renderSvc()});
+
+/* calculadora */
+var S={plan:'Pro',m:3,ext:{eval:1},disc:'funcional'};
+function renderCalc(){
+ $('#plans').innerHTML=PLANS.map(function(p){return'<label class="plan"><input type="radio" name="pl" value="'+p.id+'"'+(S.plan===p.id?' checked':'')+'><b>'+p.id+'</b><em>S/ '+p.pr+'/mes</em><small>'+p.t+'</small></label>'}).join('');
+ $('#dur').innerHTML=DUR.map(function(d){return'<label><input type="radio" name="du" value="'+d.m+'"'+(S.m===d.m?' checked':'')+'><span>'+d.l+'</span></label>'}).join('');
+ $('#ext').innerHTML=EXT.map(function(x){return'<label><input type="checkbox" value="'+x.id+'"'+(S.ext[x.id]?' checked':'')+'><span>'+x.l+' (S/ '+x.pr+(x.once?' único':'/mes')+')</span></label>'}).join('');
+ $('#disc').innerHTML=DISC.map(function(d){return'<label><input type="radio" name="di" value="'+d.id+'"'+(S.disc===d.id?' checked':'')+'><span>'+d.n+'</span></label>'}).join('');
+}
+var money=function(n){return'S/ '+n.toFixed(2).replace(/\.00$/,'')};
+var lastTxt='';
+function calc(){
+ var p=PLANS.filter(function(x){return x.id===S.plan})[0],d=DUR.filter(function(x){return x.m===S.m})[0],dc=DISC.filter(function(x){return x.id===S.disc})[0];
+ var base=p.pr*d.m,off=base*d.off,rows=[['Plan '+p.id+' x '+d.m+(d.m>1?' meses':' mes'),money(base)]],extra=0,names=[];
+ if(d.off)rows.push(['Descuento por duración ('+Math.round(d.off*100)+'%)','<span class="off">- '+money(off)+'</span>']);
+ EXT.forEach(function(x){if(S.ext[x.id]){var v=x.once?x.pr:x.pr*d.m;extra+=v;names.push(x.l);rows.push([x.l,money(v)])}});
+ var mat=d.m>=6?0:50;rows.push(['Matrícula',mat?money(mat):'<span class="off">Sin costo</span>']);
+ var total=base-off+extra+mat;
+ $('#brk').innerHTML=rows.map(function(r){return'<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'}).join('');
+ $('#tot').textContent=money(total);
+ lastTxt='Cotización Kallpa Training\nPlan: '+p.id+' ('+d.m+(d.m>1?' meses':' mes')+')\nDisciplina: '+dc.n+'\nExtras: '+(names.join(', ')||'ninguno')+'\nTotal: '+money(total)+'\nQuiero reservar mi clase gratis.';
+ $('#wa').href='https://wa.me/51962000000?text='+encodeURIComponent(lastTxt);
+}
+renderCalc();calc();
+$('#cotizar').addEventListener('change',function(e){
+ var t=e.target;
+ if(t.name==='pl')S.plan=t.value;else if(t.name==='du')S.m=+t.value;else if(t.name==='di'){S.disc=t.value;var d=DISC.filter(function(x){return x.id===t.value})[0];S.plan=d.p;renderCalc()}
+ else if(t.type==='checkbox')S.ext[t.value]=t.checked?1:0;
+ calc();
+});
+$('#cp').addEventListener('click',function(){
+ function ok(){toast('Cotización copiada')}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(lastTxt).then(ok,function(){fallback()})}else fallback();
+ function fallback(){var t=document.createElement('textarea');t.value=lastTxt;document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){toast('No se pudo copiar')}t.remove()}
+});
+$('#svc').addEventListener('click',function(e){
+ var b=e.target.closest('[data-q]');if(!b)return;
+ var d=DISC.filter(function(x){return x.id===b.dataset.q})[0];S.disc=d.id;S.plan=d.p;renderCalc();calc();
+ $('#cotizar').scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+/* proyectos */
+$('#prj').innerHTML=PRJ.map(function(p,i){return'<button class="pcard tilt" data-tilt="6" data-i="'+i+'"><div class="im"><img loading="lazy" src="'+U(p.im,800)+'" alt="'+p.t+'" onerror="'+fb+'"></div><div class="tx"><div class="tags"><span class="tag">'+p.c+'</span><span class="st '+(p.ok?'ok':'go')+'">'+p.s+'</span></div><h3>'+p.t+'</h3><p>'+p.d+'</p></div><div class="glare"></div></button>'}).join('');
+var mo=$('#mo'),last;
+$('#prj').addEventListener('click',function(e){
+ var b=e.target.closest('.pcard');if(!b)return;var p=PRJ[+b.dataset.i];last=b;
+ $('#mb').innerHTML='<button class="xbtn" data-close aria-label="Cerrar"><i data-lucide="x"></i></button><img src="'+U(p.im,1200)+'" alt="'+p.t+'" onerror="'+fb+'"><div class="bd"><div class="tags"><span class="tag">'+p.c+'</span><span class="st '+(p.ok?'ok':'go')+'">'+p.s+'</span></div><h3>'+p.t+'</h3><p style="color:var(--mute)">'+p.d+'</p><ul>'+p.l.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><a class="btn btn-p" href="#contacto" data-close>Quiero algo similar</a></div>';
+ mo.classList.add('open');icons();$('.xbtn',mo).focus();
+});
+
+/* galeria */
+$('#gal').innerHTML=GAL.map(function(g,i){return'<button data-i="'+i+'" aria-label="Ampliar: '+g[1]+'"><img loading="lazy" src="'+U(g[0],i%3===0?700:800)+'" alt="'+g[1]+'" onerror="'+fb+'"><span>'+g[1]+'</span></button>'}).join('');
+var lb=$('#lb'),gi=0;
+function show(i){gi=(i+GAL.length)%GAL.length;$('#li').src=U(GAL[gi][0],1600);$('#li').alt=GAL[gi][1];$('#lc').textContent=GAL[gi][1]+' ('+(gi+1)+' de '+GAL.length+')'}
+$('#gal').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;last=b;show(+b.dataset.i);lb.classList.add('open');$('.xbtn',lb).focus()});
+$('#lp').addEventListener('click',function(){show(gi-1)});$('#ln').addEventListener('click',function(){show(gi+1)});
+
+/* cerrar overlays */
+function closeAll(){mo.classList.remove('open');lb.classList.remove('open');if(last&&last.focus)last.focus()}
+[mo,lb].forEach(function(o){o.addEventListener('click',function(e){if(e.target===o||e.target.closest('[data-close]'))closeAll()})});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape')closeAll();
+ if(lb.classList.contains('open')){if(e.key==='ArrowLeft')show(gi-1);if(e.key==='ArrowRight')show(gi+1)}
+});
+
+/* formulario */
+var frm=$('#frm');
+function setErr(id,msg){var f=$('#'+id).closest('.f');f.classList.toggle('bad',!!msg);$('.err',f).textContent=msg||''}
+frm.addEventListener('submit',function(e){
+ e.preventDefault();var ok=true,v=function(id){return $('#'+id).value.trim()};
+ var chk=[['nm',v('nm').length<3,'Escribe tu nombre completo.'],['tl',!/^9\d{8}$/.test(v('tl').replace(/\s/g,'')),'Ingresa un celular de 9 dígitos que empiece con 9.'],['em',!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('em')),'Ingresa un correo válido, por ejemplo nombre@correo.com.'],['ob',!v('ob'),'Elige tu objetivo principal.'],['ms',v('ms').length<10,'Escribe al menos 10 caracteres.']];
+ chk.forEach(function(c){setErr(c[0],c[1]?c[2]:'');if(c[1])ok=false});
+ if(!ok){var f=$('.bad .i',frm);if(f)f.focus();return}
+ var code='KAL-'+Math.random().toString(36).slice(2,7).toUpperCase();
+ $('#okt').textContent='Gracias, '+v('nm').split(' ')[0]+'. Tu código es '+code+'. Te llamaremos hoy para confirmar tu clase gratis.';
+ $('#okb').classList.add('show');frm.reset();icons();$('#okb').scrollIntoView({behavior:'smooth',block:'center'});
+});
+$$('.i',frm).forEach(function(i){i.addEventListener('input',function(){setErr(i.id,'')})});
+
+/* contadores */
+var cio=new IntersectionObserver(function(en){en.forEach(function(x){
+ if(!x.isIntersecting)return;cio.unobserve(x.target);var el=x.target,n=+el.dataset.n,t0=null;
+ (function st(t){t0=t0||t;var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('es-PE');if(k<1)requestAnimationFrame(st)})(performance.now());
+})},{threshold:.6});
+$$('[data-n]').forEach(function(e){cio.observe(e)});
+
+/* efecto 3D */
+var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches&&!window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine){
+ document.addEventListener('pointermove',function(e){
+  var c=e.target.closest&&e.target.closest('.tilt');
+  $$('.tilt.moving').forEach(function(t){if(t!==c){t.classList.remove('moving');t.style.setProperty('--rx','0deg');t.style.setProperty('--ry','0deg')}});
+  if(!c)return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,m=+c.dataset.tilt||8;
+  c.classList.add('moving');
+  c.style.setProperty('--ry',((x-.5)*2*m).toFixed(2)+'deg');
+  c.style.setProperty('--rx',((.5-y)*2*m).toFixed(2)+'deg');
+  c.style.setProperty('--gx',(x*100)+'%');c.style.setProperty('--gy',(y*100)+'%');
+ });
+ document.addEventListener('pointerleave',function(){$$('.tilt').forEach(function(t){t.classList.remove('moving');t.style.setProperty('--rx','0deg');t.style.setProperty('--ry','0deg')})});
+}
+icons();
+})();
+</script>
+</body>
+</html>
